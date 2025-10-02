@@ -1,0 +1,12 @@
+{"error":"getAllOrganizations is not defined","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 21:44:05"}
+{"error":"createOrganization is not defined","level":"error","message":"Error creating organization","service":"user-service","timestamp":"2025-09-18 21:46:18"}
+{"error":"createOrganization is not defined","level":"error","message":"Error creating organization","service":"user-service","timestamp":"2025-09-18 21:48:17"}
+{"error":"createOrganization is not defined","level":"error","message":"Error creating organization","service":"user-service","timestamp":"2025-09-18 21:49:44"}
+{"error":"getAllOrganizations is not defined","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 21:54:47"}
+{"error":"getAllOrganizations is not defined","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 21:54:50"}
+{"error":"getAllOrganizations is not defined","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 21:54:57"}
+{"error":"Schema hasn't been registered for model \"User\".\nUse mongoose.model(name, schema)","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 21:55:17"}
+{"error":"Schema hasn't been registered for model \"User\".\nUse mongoose.model(name, schema)","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 22:01:20"}
+{"error":"Schema hasn't been registered for model \"User\".\nUse mongoose.model(name, schema)","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 22:53:39"}
+{"error":{},"level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 22:54:30"}
+{"error":{},"level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 22:55:48"}

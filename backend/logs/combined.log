@@ -1,0 +1,29 @@
+{"level":"info","message":"register created","service":"user-service","timestamp":"2025-09-06 15:33:39","userId":3}
+{"level":"info","message":"register created","service":"user-service","timestamp":"2025-09-06 15:54:28","userId":3}
+{"count":0,"level":"info","message":"Fetched users","service":"user-service","timestamp":"2025-09-11 11:48:34"}
+{"count":0,"level":"info","message":"Fetched users","service":"user-service","timestamp":"2025-09-11 11:52:25"}
+{"count":0,"level":"info","message":"Fetched organizations","service":"user-service","timestamp":"2025-09-11 12:01:04"}
+{"count":0,"level":"info","message":"Fetched organizations","service":"user-service","timestamp":"2025-09-11 12:03:25"}
+{"count":0,"level":"info","message":"Fetched organizations","service":"user-service","timestamp":"2025-09-11 12:03:45"}
+{"error":"getAllOrganizations is not defined","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 21:44:05"}
+{"error":"createOrganization is not defined","level":"error","message":"Error creating organization","service":"user-service","timestamp":"2025-09-18 21:46:18"}
+{"error":"createOrganization is not defined","level":"error","message":"Error creating organization","service":"user-service","timestamp":"2025-09-18 21:48:17"}
+{"error":"createOrganization is not defined","level":"error","message":"Error creating organization","service":"user-service","timestamp":"2025-09-18 21:49:44"}
+{"createdBy":"68cc31f9516a17ba45807de1","id":"68cc3219516a17ba45807de6","level":"info","message":"Created organization","service":"user-service","timestamp":"2025-09-18 21:53:53"}
+{"error":"getAllOrganizations is not defined","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 21:54:47"}
+{"error":"getAllOrganizations is not defined","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 21:54:50"}
+{"error":"getAllOrganizations is not defined","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 21:54:57"}
+{"error":"Schema hasn't been registered for model \"User\".\nUse mongoose.model(name, schema)","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 21:55:17"}
+{"createdBy":"68cc33b2afa6afb9673f671a","id":"68cc33cdafa6afb9673f671f","level":"info","message":"Created organization","service":"user-service","timestamp":"2025-09-18 22:01:09"}
+{"error":"Schema hasn't been registered for model \"User\".\nUse mongoose.model(name, schema)","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 22:01:20"}
+{"createdBy":"68cc3fdf9aaad6be05d0d596","id":"68cc40109aaad6be05d0d59b","level":"info","message":"Created organization","service":"user-service","timestamp":"2025-09-18 22:53:28"}
+{"error":"Schema hasn't been registered for model \"User\".\nUse mongoose.model(name, schema)","level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 22:53:39"}
+{"error":{},"level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 22:54:30"}
+{"createdBy":"68cc4075402fd3dec41c98ff","id":"68cc4093402fd3dec41c9904","level":"info","message":"Created organization","service":"user-service","timestamp":"2025-09-18 22:55:39"}
+{"error":{},"level":"error","message":"Error fetching organizations","service":"user-service","timestamp":"2025-09-18 22:55:48"}
+{"count":1,"level":"info","message":"Fetched organizations","service":"user-service","timestamp":"2025-09-18 22:57:56"}
+{"createdBy":"68d59c074ae7175b2053f7b0","id":"68d59c3e4ae7175b2053f7b5","level":"info","message":"Created organization","service":"user-service","timestamp":"2025-09-26 01:17:10"}
+{"count":1,"level":"info","message":"Fetched organizations","service":"user-service","timestamp":"2025-09-26 01:17:29"}
+{"count":1,"level":"info","message":"Fetched organizations","service":"user-service","timestamp":"2025-09-26 01:20:32"}
+{"createdBy":"68de419e75600d2116580009","id":"68de49fc75600d2116580025","level":"info","message":"Created organization","service":"user-service","timestamp":"2025-10-02 15:16:36"}
+{"count":1,"level":"info","message":"Fetched organizations","service":"user-service","timestamp":"2025-10-02 15:28:45"}
